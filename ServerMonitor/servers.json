@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Ubuntu-App",
+    "ipAddress": "192.168.1.15",
+    "diskUsage": 45,
+    "ramUsage": 62
+  },
+  {
+    "name": "Debian-DB",
+    "ipAddress": "10.0.0.8",
+    "diskUsage": 95,
+    "ramUsage": 40
+  },
+  {
+    "name": "CentOS-Backup",
+    "ipAddress": "172.16.0.22",
+    "diskUsage": 12,
+    "ramUsage": 25
+  }
+]
